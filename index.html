@@ -365,7 +365,7 @@ const boxr=(x,y,w,h,f='#e4e7fd')=>`<rect x="${x}" y="${y}" width="${w}" height="
 const arrow=(x1,x2,y)=>`<path d="M${x1} ${y}H${x2}m-8-6l8 6-8 6" fill="none" stroke="#565e85" stroke-width="2"/>`;
 const wave=(y,flip,col,amp=18)=>`<path d="M40 ${y}${Array.from({length:81},(_,i)=>`L${40+i*3} ${(y-(flip?-1:1)*amp*Math.sin(i/80*6*Math.PI)).toFixed(1)}`).join('')}" fill="none" stroke="${col}" stroke-width="2.5"/>`;
 const EXTRA={
-qubits:{videos:[['WjjUfEpej-0','Visualizing Qubits on the Bloch Sphere']],
+qubits:{videos:[['4EGY4ajn1Iw?si=xx-bFa0QI4ZHH-xw','Visualizing Qubits on the Bloch Sphere']],
  story:'Think of a globe. A classical bit can only stand at the North Pole (0) or the South Pole (1). A qubit can point to any city on the surface. When you measure it, it jumps to one pole, and it is more likely to jump to the nearer one.',
  art:()=>boxr(60,55,90,36)+txt(105,78,'0')+boxr(60,105,90,36)+txt(105,128,'1')+txt(105,170,'Bit: two choices')+`<circle cx="390" cy="96" r="70" fill="#e4e7fd" stroke="#3243d6" stroke-width="2"/><ellipse cx="390" cy="96" rx="70" ry="20" fill="none" stroke="#3243d6" stroke-dasharray="4 4"/><path d="M390 96L432 62" stroke="#d9481f" stroke-width="4"/><circle cx="432" cy="62" r="6" fill="#d9481f"/>`+txt(390,18,'0 (north)')+txt(390,185,'Qubit: any point on the globe'),
  terms:[['Qubit','The basic unit of quantum information, a two-level system.','A dimmer dial compared with an on/off switch, though a qubit also has a direction called phase.'],
@@ -382,7 +382,7 @@ superposition:{videos:[['cFycu-uUXsU','Hadamard Gate Explained: How to Create Qu
   ['Phase','The angle of an amplitude. It decides how amplitudes combine.','Two swings moving in step or out of step.'],
   ['Interference','Amplitudes adding up or cancelling out.','Ripples from two stones meeting in a pond.'],
   ['Measurement','Reading the qubit gives 0 or 1 and ends the superposition.','Slapping the spinning coin down: you now see one face.']]},
-entanglement:{videos:[['8quLt8z5XqA','How Do Bell States Explain Quantum Entanglement?']],
+entanglement:{videos:[['fkAAbXPEAtU?si=RN9AqGxzisxCuEhP','How Do Bell States Explain Quantum Entanglement?']],
  story:'Imagine two magic dice in different cities that always show the same number, although each roll is random. Neither person can choose the number, so no message can be sent. Unlike a pair of gloves packed into two boxes, the result is not fixed before anyone looks.',
  art:()=>boxr(60,50,80,80)+txt(100,103,'⚄','style="font-size:48px"')+txt(100,160,'Asha, Delhi')+boxr(380,50,80,80)+txt(420,103,'⚄','style="font-size:48px"')+txt(420,160,'Ravi, Chennai')+`<path d="M140 90H380" stroke="#0b7d77" stroke-width="3" stroke-dasharray="8 6"/>`+txt(260,75,'always match')+txt(260,115,'but random'),
  terms:[['Entanglement','Qubits share one joint state that cannot be split into separate states.','Two dancers whose routine only makes sense when you watch both.'],
